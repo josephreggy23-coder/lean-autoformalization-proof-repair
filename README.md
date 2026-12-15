@@ -114,8 +114,8 @@ pyproject.toml                Package metadata and build configuration
   command you configure
 
 ```powershell
-git clone https://github.com/josephreggy23-coder/Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models.git
-cd Autoformalization-and-Iterative-Proof-Repair-with-Lean-and-Language-Models
+git clone https://github.com/josephreggy23-coder/lean-autoformalization-proof-repair.git
+cd lean-autoformalization-proof-repair
 python -m pip install -e .
 python -m unittest discover -s tests -v
 ```
