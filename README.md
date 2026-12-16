@@ -2,12 +2,6 @@
 <p align="center"><img src=".github/banner-figure.png" alt="Autoformalization and Compiler-Guided Proof Repair in Lean 4" width="100%"></p>
 <!-- /umbrella-banner -->
 
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
-<!-- /umbrella-banner -->
-
 # Verified Mathematical Reasoning
 **Autoformalization and iterative proof repair with Lean 4**
 
