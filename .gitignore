@@ -34,3 +34,6 @@ desktop.ini
 .hypothesis/
 .dmypy.json
 .nox/
+
+# Jupyter
+.ipynb_checkpoints/
